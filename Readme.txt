@@ -89,3 +89,53 @@ $ git commit -m "second commit"
 [master ff1cad3] second commit
  3 files changed, 12 insertions(+)
 
+Branch 1
+ git checkout Bolambot_B1
+Switched to branch 'Bolambot_B1'
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B1)
+$ git status
+On branch Bolambot_B1
+nothing to commit, working tree clean
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B1)
+$ git merge master
+Updating 4bb259c..99fb74c
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 +++
+ Profile.txt    |  7 +++++
+ Readme.txt     | 91 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 103 insertions(+)
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B1)
+$
+git add Profile.txt
+git add Readme.txt
+git commit -m "Add a new file"
+
+Branch 2
+git status
+On branch Bolambot_B1
+nothing to commit, working tree clean
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B1)
+$ git checkout Bolambot_B2
+Switched to branch 'Bolambot_B2'
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B2)
+$ git merge master
+Updating 4bb259c..99fb74c
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 +++
+ Profile.txt    |  7 +++++
+ Readme.txt     | 91 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 103 insertions(+)
+
+CSU@INT17 MINGW64 ~/OneDrive/Desktop/Bolambot_IT120_Act1 (Bolambot_B2)
+$ git checkout Bolambot_B1 -- Readme.txt
+
+git add Education.txt
+git add Readme.txt
+git commit -m "added a new file in branch 2"
