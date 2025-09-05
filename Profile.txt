@@ -5,3 +5,9 @@ Gender: Female
 Age: 19
 Birthday: October 5 2005
 Contacts: 09274291232
+Birth of Place: Sto.Nino Jabonga ADN
+Religion: Catholic
+FathersName: Junie T. Bolambot Sr.
+Occupation: Deceased
+MothersName: Charlyn M. Bolambot
+Occupation: HouseKeeper
